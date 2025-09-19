@@ -71,7 +71,7 @@ class _CounterScreenValueNotifierState extends State<CounterScreenValueNotifier>
                     return Container(
                       padding: const EdgeInsets.all(20),
                       decoration: BoxDecoration(
-                        color: _counterColor.withOpacity(0.08),
+                        color: _counterColor.withValues(alpha: 0.08),
                         borderRadius: BorderRadius.circular(15),
                         border: Border.all(color: _counterColor, width: 2),
                       ),

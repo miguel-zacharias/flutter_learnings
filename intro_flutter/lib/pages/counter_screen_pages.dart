@@ -60,7 +60,7 @@ class _CounterScreenState extends State<CounterScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text("Contador Interativo"),
+        title: const Text("Página de Perfil"),
         backgroundColor: Colors.brown,
       ),
       body: Container(
@@ -74,7 +74,7 @@ class _CounterScreenState extends State<CounterScreen> {
                 Container(
                   padding: const EdgeInsets.all(20),
                   decoration: BoxDecoration(
-                    color: _counterColor.withOpacity(0.08),
+                    color: _counterColor.withValues(alpha: 0.08),
                     borderRadius: BorderRadius.circular(15),
                     border: Border.all(color: _counterColor, width: 2),
                   ),
@@ -140,6 +140,20 @@ class _CounterScreenState extends State<CounterScreen> {
                       ),
                     ),
                   ],
+                ),
+                const SizedBox(height: 30),
+                ElevatedButton.icon(
+                  onPressed: () {
+                    Navigator.of(context).pop();
+                  },
+                  icon: const Icon(Icons.arrow_back, color: Colors.white),
+                  label: const Text("Voltar para Início"),
+                  style: ElevatedButton.styleFrom(
+                    backgroundColor: Colors.grey,
+                    foregroundColor: Colors.white,
+                    padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 12),
+                    textStyle: const TextStyle(fontSize: 16),
+                  ),
                 ),
               ],
             ),
